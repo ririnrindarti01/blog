@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content=width=device-width,initial-scale=1.0>
+    <link rel="stylesheet" href="style.css">
+    <title>blog pribadi </title>
+    <script src="script.js"> </script>
+</head>
+
+<body>
+    <header>
+        <h1> Blog pribadi saya </h1>
+        <p> brerbagi cerita. pengalaman,dan pengetahuan </p>
+        <div class="toggle-dark" onclick="toggleDarkMode()">mode gelap </div>
+    </header>
+    <nav>
+        <a href="#"> Home</a>
+        <a href="#"> tentang </a>
+        <a href="#"> kontak</a>
+    </nav>
+    <div class="container">
+        <div class="post">
+            <h2> Article </h2>
+            <small> di tulis pada 31 agustus 2025</small>
+            <div class="content">
+                <p> artikel menulis blog berbagi pengalaman belajar </p>
+            </div>
+            <div class="btn" onclick="toggleContent(this)">baca selengkapnya </div>
+            <div class="comments">
+                <h4> komentar: </h4>
+                <ul id="comments1"> </ul>
+                <input type="text" id="input1" placeholder="Tulis komentar...">
+                <button onclick="addComment(1)">Kirim </button>
+            </div>
+        </div>
+        <div class="post">
+            <h2> Article</h2>
+            <small>di tulis pada 31 agustus 2025 </small>
+            <div class="content">
+                <p> artikel membahas pentingnya kosistensi dalam belajar </p>
+            </div>
+            <div class="btn" onclick="toggleContent(this)">baca selengkapnya </div>
+            <div class="comments">
+                <h4> Komentar: </h4>
+                <ul id="comments2"> </ul>
+                <input type="text" id="input2" placeholder="Tulis komentar...">
+                <button onclick="addComment(2)">Kirim </button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p> &copy 2025 blog</p>
+    </footer>
+
+</body>
+
+</html>
